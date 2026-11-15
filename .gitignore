@@ -1,0 +1,13 @@
+# User data and temporary files
+CODES/pothole_app/users.db
+CODES/pothole_app/ngrok_output.txt
+CODES/pothole_app/static/uploads/
+CODES/pothole_app/static/predictions/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.env
+.env.*
+venv/
+.venv/
