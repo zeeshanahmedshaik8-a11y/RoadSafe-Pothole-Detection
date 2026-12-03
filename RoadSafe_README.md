@@ -92,27 +92,6 @@ The methodology uses bounding-box area as a proxy for apparent pothole size:
 
 The report describes a confidence threshold above 0.5 for accepting detections. Actual runtime settings should be checked in the implementation. Pixel area depends on camera distance, perspective and resolution; it is not a calibrated measurement of physical size or depth.
 
-## Application Screenshots
-
-### Detection Dashboard
-Choose image, video or live camera analysis.
-
-![Detection dashboard](assets/dashboard.jpeg)
-
-### Image Detection
-View bounding boxes, pothole counts and severity indicators.
-
-![Image detection](assets/image-detection.jpeg)
-
-### Video Detection
-Analyze road footage frame by frame.
-
-![Video detection](assets/video-detection.jpeg)
-
-### Live Detection
-Monitor road conditions through a camera feed.
-
-![Live detection](assets/live-detection.jpeg)
 
 ## Reporting and Dashboards
 
